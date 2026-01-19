@@ -1,0 +1,13 @@
+Id_Venta,Id_Vendedor,Cliente_Bodega,Factura,Tipo_Pago,Valor,Tipo_Cliente,Productos_Nuevos,Fecha
+,tatiana,Restaurante Gastro Bar El Espejo Restaurante Gastro Bar El Espejo/Matanza,,trasferencia,"$754.900,00",,,01-03-2026
+,tatiana,Laureles La Campiña,pos-676,efectivo,"$494.200,00",,,01-02-2026
+,tatiana,Hernando Parrilla / Cesar Joya Cesar Agusto Joya Florez,pos-686,targeta,"$892.400,00",,,01-05-2026
+,tatiana,Edgar Rueda Gomez Egdar Rueda,pos-689,efectivo,"$284.000,00",,,01-05-2026
+,tatiana,Surtiverduras La Economia Del Sur / Ruth Yamile,pos-701,trasferencia,"$1.173.900,00",,,01-05-2026
+,tatiana,Marcela Staci Campanaso Charcutería,pos-698,efectivo,"$214.000,00",,,01-05-2026
+,tatiana,Restaurante Gastro Bar El Espejo Restaurante Gastro Bar El Espejo/Matanza,pos-729,trasferencia,"$1.217.900,00",,,01-08-2026
+,tatiana,parnaso,pos-718,efectivo,"$237.000,00",,,
+1,Tatiana Poveda,Hernando Parrilla / Cesar Joya,pos-766,Credito,"$772.800,00",Antiguo,No,2026-01-12
+2,Tatiana Poveda,Restaurante Gastro Bar El Espejo,fv-4 12865,Transferencia,"$1.436.100,00",Antiguo,No,2026-01-12
+3,Tatiana Poveda,cafeteria pontificie,pos 779,Efectivo,"$180.000,00",Antiguo,No,2026-01-14
+4,Tatiana Poveda,Esperanza Molano,pos-785,Efectivo,"$391.900,00",Antiguo,No,2026-01-14

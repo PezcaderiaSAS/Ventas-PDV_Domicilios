@@ -1,0 +1,13 @@
+ID_Domicilio,Cliente_Pdv,Direccion,Barrio,Ciudad,Telefono,Factura,Valor,Medio pago,Fecha
+1,Arturo Torres,cra 28#54-51 apto 203,,bucaramanga,3003079734,tdv 1007,"$282.300,00",efectivo,01-08-2026
+2,El Gran Pez Jhony Carrillo,Plaza San Francisco,San francisco,Bucaramanga,3162352118,prueba,"$50.000,00",Efectivo,2026-01-08
+3,Maroma Bar Restaurante,peatonal #37 35 Mejoras Publicas,cabecera,Bucaramanga,3168955457,pos-749,"$464.000,00",Efectivo,2026-01-09
+4,,,,,,,,Efectivo,2026-01-09
+5,Luz Diaz,cra 24 11-22,san francisco,Bucaramanga,3107742501,tdv-1052,"$130.000,00",Efectivo,2026-01-10
+6,Mario Garcia,CARERRA 34 10-35,los pinos,Bucaramanga,3002466060,tdv 1054,"$92.000,00",Efectivo,2026-01-10
+7,angelica buitrago,cra 21 # 22-46,villa campestre 3 etp,Giron,,tdv 1053,"$98.900,00",Efectivo,2026-01-10
+8,Laureles La Campiña,CARRERA 36 29-35,campiña,Giron,3169286178,pos 758,"$418.800,00",Efectivo,2026-01-10
+9,Hugo Remolina,CALLE 51 #15-6 SAN MIGUEL,san miguel,Bucaramanga,3134888433,tdv 1119,"$104.000,00",Efectivo,2026-01-14
+10,Luz Marina Dulcey,calle 50 #26-85 apto 101 torre 1,san luis,Bucaramanga,3202367874,tdv 1105,"$115.000,00",Efectivo,2026-01-14
+11,Hernando Amado,playon el exito del yin,playon ,San Gil,3138505591,tdv 1101,"$156.000,00",Efectivo,2026-01-14
+12,Elvira Leon,Cll 35 21-57 centro,centro,Bucaramanga,3166915377,tdv-1120,"$105.000,00",Efectivo,2026-01-14

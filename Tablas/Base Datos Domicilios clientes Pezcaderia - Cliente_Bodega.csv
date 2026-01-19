@@ -1,0 +1,276 @@
+ID_Cliente_Bodega,Cliente,Razón Social,Identificación,Tipo de ID,Direccion,Telefono,Ciudad,Etiqueta Cliente
+1,Yurgen Moreno,Yurgen Moreno,1098703670,Cédula de ciudadanía,Calle 16 # 32445,3165871251,Bucaramanga,Yurgen Moreno
+2,Yuli Andrea Alvarez Lache,La Pezcaderia Sas,1098637757,NIT,Cra 22 # 14 - 34,3162129273,Bucaramanga,Yuli Andrea Alvarez Lache La Pezcaderia Sas
+3,Astrid Bayona Bautista,La Barra Fitness,21949600,Cédula de ciudadanía,Calle 46 # 25-34 Brr Recraeo,3214268752,Barrancabermeja,Astrid Bayona Bautista La Barra Fitness
+4,Jose Luis Vega,Jvega Group Sas - Lacorte,901326663,NIT,Callel 58 # 18-17 Brr Pueblo Nuevo,3102428270,Barrancabermeja,Jose Luis Vega Jvega Group Sas - Lacorte
+5,Isabel Torres Patiño,Pespocar Sas,901709810,NIT,Cra 21 # 55 - 28,3013842195,Barrancabermeja,Isabel Torres Patiño Pespocar Sas
+6,Esther Monsalve Peña,La Cazuela / Esther Monsalve Peña,37924451,Cédula de ciudadanía,Cra 14 # 50-21,3176821749,Barrancabermeja,Esther Monsalve Peña La Cazuela / Esther Monsalve Peña
+7,Henry Yair Correa Caraballo,Sette / Henry Yair Correa Caraballo,13511739,Cédula de ciudadanía,Calle 60 # 16 -87 Barrio Aguas Callearas,3173796528,Barrancabermeja,Henry Yair Correa Caraballo Sette / Henry Yair Correa Caraballo
+8,Rainerio Carrillo Perez,El Puerto / Rainerio Carrillo Perez,91510558,Cédula de ciudadanía,Cra 25 # 45 - 82 Barrio El Recraeo,3132045818,Barrancabermeja,Rainerio Carrillo Perez El Puerto / Rainerio Carrillo Perez
+9,Pal Caminito Sas,Pal Caminito Sas,901167731,NIT,Calle 46 # 25-05,3108699283,Barrancabermeja,Pal Caminito Sas
+10,Fruver 50,Comercializadora Carganacol Sas,9006101548,NIT,Calle 37 # 42-294,3105594556,Barrancabermeja,Fruver 50 Comercializadora Carganacol Sas
+11,Johana Rios,La Casetta,102625374,NIT,Cra 23 # 49-02,3002639983,Barrancabermeja,Johana Rios La Casetta
+12,Lina Leidy Gutierrez Beltran,Cevicheria Sabor Marino,37860078,NIT,Calle 52 # 15-31,6200491,Barrancabermeja,Lina Leidy Gutierrez Beltran Cevicheria Sabor Marino
+13,Gloria Monsalve Peña,Mar Azul / Gloria Monsalve Peña,37926241,Cédula de ciudadanía,Calle 50 #16 - 20,6223714,Barrancabermeja,Gloria Monsalve Peña Mar Azul / Gloria Monsalve Peña
+14,Luz Libia Jaime Suarez,La Pataconeria,37557820,NIT,Diagonal 56 # 18A - 88 Cc San Silvestre Local309,6202797,Barrancabermeja,Luz Libia Jaime Suarez La Pataconeria
+15,Hotel Olga Lucia,Estilo Construcciones Sas,900272426,Cédula de ciudadanía,Kilometro 5 Autopista Barranca,6200500,Barrancabermeja,Hotel Olga Lucia Estilo Construcciones Sas
+16,Judith Cala Reyes,San Parrilla,37939526,Cédula de ciudadanía,Cra 19 # 52-22 Apto 101,6112835,Barrancabermeja,Judith Cala Reyes San Parrilla
+17,Grupo Gastronomico Pradillo S.A.S,Restaurante Los Rodriguez,1098694283,Cédula de ciudadanía,Cra 24 # 31-110 Torre 1 Apto 303 Antonia Santos,3134154745,Bucaramanga,Grupo Gastronomico Pradillo S.A.S Restaurante Los Rodriguez
+18,Deana Gran Fruver,Hvb Frutas Y Verduras S.A.S,900960349,NIT,Calle 33 # 29- 46,3227625006,Bucaramanga,Deana Gran Fruver Hvb Frutas Y Verduras S.A.S
+19,Yurani Garces,Distriluna/S S.A.S,901701494,NIT,Cra 12 17 N 21,3507810956,Bucaramanga,Yurani Garces Distriluna/S S.A.S
+20,Rogelio Roa Parra,Rogelio Roa Parra,91214443,Cédula de ciudadanía,Calle 54 # 17B-31,3172283068,Bucaramanga,Rogelio Roa Parra
+21,Elkin Garcia,Supermercados Mercaline Cris,109581719,NIT,Cra 19 # 59 - 04 Local 1 Brr La Trinidad,6183835,Bucaramanga,Elkin Garcia Supermercados Mercaline Cris
+22,Hermanos Sagrada Familia,Congregacion Hermanos De La Sagrada Familia,900110788,NIT,Cra 18 N 16-55,3212743652,Bucaramanga,Hermanos Sagrada Familia Congregacion Hermanos De La Sagrada Familia
+23,Kelyz Beatriz Toloza Malaver,Kelyz Beatriz Toloza Malaver,63484108,Cédula de ciudadanía,Calle 99 # 33 A 21,3186746764,Bucaramanga,Kelyz Beatriz Toloza Malaver
+24,Sergio Andres Prada Diaz,Restaurante La Cocina,1098776438,Cédula de ciudadanía,Cra 28 # 51 55,3183929464,Bucaramanga,Sergio Andres Prada Diaz Restaurante La Cocina
+25,Fabian Mantilla,Restaurante Tuti And Chips Bistro Sas,901248126,NIT,Cra 29 # 51-109,3176465117,Bucaramanga,Fabian Mantilla Restaurante Tuti And Chips Bistro Sas
+26,Viviana Torres,Ciudad Bonita Gourmet Sas - En Reorganizacion,804015630,NIT,Calle 35 22 01 Brr Antonia Santos,3164303438,Bucaramanga,Viviana Torres Ciudad Bonita Gourmet Sas - En Reorganizacion
+27,Dadmis Alvarez-Cabecera,Comercializadora Mi Huerta Sas - Cabecera,901713457,NIT,Cra 35 # 51 - 17,3133931437,Bucaramanga,Dadmis Alvarez-Cabecera Comercializadora Mi Huerta Sas - Cabecera
+28,Dadmis Alvarez-Diamante,Comercializadora Mi Huerta Sas - Diamante,901713458,NIT,Av 89 No 23-71,3133931437,Bucaramanga,Dadmis Alvarez-Diamante Comercializadora Mi Huerta Sas - Diamante
+29,Maria Ilda Gomez De Cepeda,Maria Ilda Gomez De Cepeda,63390533,NIT,Calle 45 # 28-44,6715620,Bucaramanga,Maria Ilda Gomez De Cepeda
+30,Sandra Cinamon,Inversiones Cinnamon Gourmet S.A.,900278802,NIT,Cc La Quinta Primera Fase Piso 5 Lc 505,6432213,Bucaramanga,Sandra Cinamon Inversiones Cinnamon Gourmet S.A.
+31,Nieves Arguello,Grupo Tejaditos Sas,901204143,NIT,Cra 30 No 33-59,6346028,Bucaramanga,Nieves Arguello Grupo Tejaditos Sas
+32,Claudia Martinez,Petit Comite Bistro-Cafe S.A.S.,901175360,NIT,Cra 39 # 48-30 Apto 602 Edificio Bacary,6719980,Bucaramanga,Claudia Martinez Petit Comite Bistro-Cafe S.A.S.
+33,Josefina Nuñez Pedraza,Josefina Nuñez Pedraza,63480388,Cédula de ciudadanía,Plaza San Francisco,6719980,Bucaramanga,Josefina Nuñez Pedraza
+34,Brigitte Suzelth Herrera Hernandez,Brigitte Suzelth Herrera Hernandez,63340063,Cédula de ciudadanía,Plaza De Mercado San Fco,6719315,Bucaramanga,Brigitte Suzelth Herrera Hernandez
+35,Natalia Señora Bucramanga,Señora Bucaramanga Ltda,890204949,NIT,Cra 27 # 21-70,6345142,Bucaramanga,Natalia Señora Bucramanga Señora Bucaramanga Ltda
+36,Torres Vargas Asociados S.A.S,La Chispa Al Rojo,900476330,NIT,Calle 33 #30-74,6343410,Bucaramanga,Torres Vargas Asociados S.A.S La Chispa Al Rojo
+37,Wilson Paipa,Pescocentro Bucaro S.A.S,901245383,NIT,Calle 21 #18-32,6336685,Bucaramanga,Wilson Paipa Pescocentro Bucaro S.A.S
+38,Freddy Salinas,Salipez Cucuta Sas,901409803,NIT,Galpon B Nueva Sexta Locales 169 170 171 Brr Cenabastos,3114802261,Cucuta,Freddy Salinas Salipez Cucuta Sas
+39,Alejandro Nan King,Corporacion Nan King Sas,901302833,NIT,Calle 6 13E 26,3214029141,Cucuta,Alejandro Nan King Corporacion Nan King Sas
+40,Norely Rubio Ardila,Norely Rubio Ardila,37277641,Cédula de ciudadanía,Galpon C Pt 24 Mayorista De Pescado Nueva Sexta,3133879881,Cucuta,Norely Rubio Ardila
+41,Fredy Ivan Salinas Calderon,Fa Y Pez,13447032,Cédula de ciudadanía,Nueva Sexta Local 172,3114802261,Cucuta,Fredy Ivan Salinas Calderon Fa Y Pez
+42,Ivan Mora Maldonado,Restaurante Punta Velero,13511372,Cédula de ciudadanía,Via Ruitoque Km 4 Local,3142913570,Floridablanca,Ivan Mora Maldonado Restaurante Punta Velero
+43,Miguel Angel Blanco Rosales,Restaurante El Ejecutivo 35,13826045,Cédula de ciudadanía,Cra 25 41 05 Conj Alameda De Cañaveral T 4 203,6392009,Floridablanca,Miguel Angel Blanco Rosales Restaurante El Ejecutivo 35
+44,Leidy Leidy,Montalto Torres Sas,901229732,NIT,Vrd Rio Frio Chiscapa 2 Cas 1,3134339001,Floridablanca,Leidy Leidy Montalto Torres Sas
+45,Supermercado Las Palomas S.A.S,Supermercado Las Palomas S.A.S,901524890,NIT,Cra 26 # 17-22 Portal Campestre,3105570419,Giron,Supermercado Las Palomas S.A.S
+46,Sebastian Juan,Hotel San Juan Sas,890205371,NIT,Giron,3012474869,Giron,Sebastian Juan Hotel San Juan Sas
+47,Maria De Los Angeles Pico Rincon,Supermercado La Fortuna Sas,901300893,NIT,Cra 26 # 17-22,6991376,Giron,Maria De Los Angeles Pico Rincon Supermercado La Fortuna Sas
+48,Sulpicio Rodriguez Robayo,Sulpicio Rodriguez Robayo,91291826,Cédula de ciudadanía,Calle 33 # 29-46,6960441,Giron,Sulpicio Rodriguez Robayo
+49,Robiel Andres Cadena Serrano,Robiel Andres Cadena Serrano,1099373392,Cédula de ciudadanía,Calle 7D 9-57 Barrio Ciudad Bos,3165352515,Aguachica,Robiel Andres Cadena Serrano
+50,Maria Jose Carrillo,Casa Wajira Sas,901757072,NIT,Callel 8B # 5 - 30 Pj Los Miserables,3132780127,Pamplona,Maria Jose Carrillo Casa Wajira Sas
+51,Kelly Andrea Aguayo Rico,La Finca,109038719,Cédula de ciudadanía,Calle 6A 5A - 06,3127554798,Pamplona,Kelly Andrea Aguayo Rico La Finca
+52,Nancy Beatriz Castellanos Vera,Nancy Beatriz Castellanos Vera,60263668,Cédula de ciudadanía,Calle 5 # 4 Barrio Centro,3203028643,Pamplona,Nancy Beatriz Castellanos Vera
+53,Alexis Jaimes,Alexis Jaimes,88161076,Cédula de ciudadanía,Calle 4 8-125,3167962073,Pamplona,Alexis Jaimes
+54,Edwin Javier Botero,Edwin Javier Botero,100206384,Cédula de ciudadanía,Avenida 1 # 8-09,3153619010,Pamplona,Edwin Javier Botero
+55,Cindy Leon - Las Delicias Del Mar,Las Delicias - Inversiones Cl Leon S.A.S,901525236,NIT,Calle 6 # 7 -60 Centro,3153300873,Pamplona,Cindy Leon - Las Delicias Del Mar Las Delicias - Inversiones Cl Leon S.A.S
+56,Bella Liz Lozano Rivero,Bella Liz Lozano Rivero,60380020,Cédula de ciudadanía,Plaza Abastos Balcon Carnicos Local 30,3125589160,Pamplona,Bella Liz Lozano Rivero
+57,Hernando Rincon Santos,Restaurante Juanmar Sas - San Gil,91069121,NIT,Calle 11 # 9- 62,3133762489,San Gil,Hernando Rincon Santos Restaurante Juanmar Sas - San Gil
+58,Edith Johana Duarte Suarez,Carnes Hugo,1101992029,Cédula de ciudadanía,Cra 11 # 14-41 Local 3,3202345641,San Gil,Edith Johana Duarte Suarez Carnes Hugo
+59,Yesenia Leon Rueda,Hotel De Leon,37843358,Cédula de ciudadanía,Calle 56 # 21-49,6436998,Bucaramanga,Yesenia Leon Rueda Hotel De Leon
+60,Luis Jimenez,Obras Colombia Y Servicios Obracol S.A.S,900995495,NIT,Cra 12 # 5 126 Apto 1207 Ed Acuarium,3108180071,San Gil,Luis Jimenez Obras Colombia Y Servicios Obracol S.A.S
+61,Sol Angel Acanio Ascanio,Sol Angel Acanio Ascanio,109483152,Cédula de ciudadanía,Calle 14 # 10-66,3105674522,San Gil,Sol Angel Acanio Ascanio
+62,Oscar Pinos,Supermercado Pinos,125,Cédula de ciudadanía,Calle9-58-28,3142571239,Bucaramanga,Oscar Pinos Supermercado Pinos
+63,César,Humilladero,1098686680,Cédula de ciudadanía,Barrio Humilladero,3122100752,Pamplona,César Humilladero
+64,Karol Tatiana Serrano,Carnes Santacruz Piedecuesta,1045734114,Cédula de ciudadanía,,3016510953,Piedecuesta,Karol Tatiana Serrano Carnes Santacruz Piedecuesta
+65,Plaza Villabel,Plaza Villabel,10983637,Cédula de ciudadanía,Plaza De Mercado Villabel,0,Bucaramanga,Plaza Villabel
+66,Olga Lucia Soler,Restaurante La Parrilla De Julian,63484117,Cédula de ciudadanía,"Calle 17 # 18 - 28, San Francisco",3114810875,Bucaramanga,Olga Lucia Soler Restaurante La Parrilla De Julian
+67,Punto De Venta,Punto De Venta Pezcaderia,901246730-3,NIT,Carrera 22 # 14 - 34,3162127293,Bucaramanga,Punto De Venta Punto De Venta Pezcaderia
+68,Nathalie Chaparro Muñoz,Tarriko,1098692779,NIT,Calle 16 32 45,3183398137,Bucaramanga,Nathalie Chaparro Muñoz Tarriko
+69,Humilladero,Humulladero,12345678,Cédula de ciudadanía,Pamplona,11555225,Pamplona,Humilladero Humulladero
+70,Faipez,Faipex,123456,NIT,Cucuta,123456,Cucuta,Faipez Faipex
+71,Carnes Pamplona,Carnes Pamplona,1234578,NIT,Pamplona,3102219237,Pamplona,Carnes Pamplona
+72,Alberto Tona,Casa Tona Hotel Boutique,900737296,NIT,Finca La Esperanza,3005551936,Bucaramanga,Alberto Tona Casa Tona Hotel Boutique
+73,Edson Antonio Sanabria Pradilla,Carnes Romos,13724902,Cédula de ciudadanía,Cra 33 # 94A - 21,3166046440,Bucaramanga,Edson Antonio Sanabria Pradilla Carnes Romos
+74,Elvia Patiño Rueda,Pescocañaveral,3184975599,Cédula de ciudadanía,Plazoleta Restaurantes Centro Comercial Cañaveral,3184975599,Floridablanca,Elvia Patiño Rueda Pescocañaveral
+75,Jhon Moron,Comercializadora El Puerto Del Sur Sas,901619675,NIT,Calle 12 # 12 - 42,3105822919,Aguachica,Jhon Moron Comercializadora El Puerto Del Sur Sas
+76,Lucy Ortiz,El Muelle,3156799067,Cédula de ciudadanía,Calle 56 # 16A - 44,3156799067,Bucaramanga,Lucy Ortiz El Muelle
+77,Yazmin Leal,Yazmin Leal / La Nueva Gloria,102567823,NIT,Calle105#22-15,3013961192,Bucaramanga,Yazmin Leal Yazmin Leal / La Nueva Gloria
+78,El Gran Pez,Marta Guarin,1098686689,Cédula de ciudadanía,Plaza Mercado Guarin,#ERROR!,Bucaramanga,El Gran Pez Marta Guarin
+79,El Mono,Papi Quiero Carne,3170370611,Cédula de ciudadanía,Calle 103N1308 Barrio Coaviconza,3209070536,Bucaramanga,El Mono Papi Quiero Carne
+80,Fruver La 200,Fruver La 200,377452819,,Calle 200 Florida Bomba,322 8677572,Floridablanca,Fruver La 200
+81,Lomos Y Chatas Real De Minas,Lomos Y Chatas Real De Minas,3232535005,Cédula de ciudadanía,Dg 13#60A-54,3232535003,Bucaramanga,Lomos Y Chatas Real De Minas
+82,Ruta 18,Ruta 18,12345,NIT,Cra18 12#13,#ERROR!,Bucaramanga,Ruta 18
+83,Lomos Chats Las 21,Lomos Chatas La 21,10226734,NIT,Cra 21-13-25 San Francisco,#ERROR!,Bucaramanga,Lomos Chats Las 21 Lomos Chatas La 21
+84,Yolanda Real De Minas,Yolanda Real De Minas,3002144922,Cédula de ciudadanía,Calle65A-01 Canelos,3002144922,Bucaramanga,Yolanda Real De Minas
+85,Willy Garcia,Lomos Y Chatas Mutis,3142637593,Cédula de ciudadanía,2W#55-11,3142637593,Bucaramanga,Willy Garcia Lomos Y Chatas Mutis
+86,Alicia Lache De Alvarez,Alicia Lache De Alvarez,3166179106,Cédula de ciudadanía,Plaza San Francisco,3166179106,Bucaramanga,Alicia Lache De Alvarez
+87,Marcela Staci,Campanaso Charcutería,3167427989,NIT,Carrera 18 #28-13 La Trinida,3167427989,Floridablanca,Marcela Staci Campanaso Charcutería
+88,Andrés Kenedy,Andrés Kenedy,3207862000,NIT,Calle 18 Nte 12-73 Barrio Kenedy,3207862900,Bucaramanga,Andrés Kenedy
+89,Flor De María Pabón Vanegas,La Fonda Paisa,63270362,Cédula de ciudadanía,Vda Menzuli Lt 4Aut Floridablanca Brr Vereda Mensuli,6563500,Floridablanca,Flor De María Pabón Vanegas La Fonda Paisa
+90,Eliza Lomos Chatas Cañaveral,Eliza Lomos Chatas Cañaveral,3133210832,NIT,Cra 26#30-35 Cañaveral,3133210832,Floridablanca,Eliza Lomos Chatas Cañaveral
+91,Antoni Plaza Florida,Antoni Plaza Florida,3185078462,NIT,Plaza Florida,3185078462,Floridablanca,Antoni Plaza Florida
+92,Nelly La 30,Nelly La 30,3104558200,NIT,"Carrera 30 # 17 - 58, San Alonso",3104558200,Bucaramanga,Nelly La 30
+93,Karen Yanerys Gutierrez Vega,Cafeteria Pontificia,1098798647,Cédula de ciudadanía,Km 7 Piedecuesta,3152143416,Piedecuesta,Karen Yanerys Gutierrez Vega Cafeteria Pontificia
+94,Fruver Cacique,Fruver Cacique,3242017010,NIT,"Circunvalar 35 #9253, Bucaramanga, Santander",3242017109,Floridablanca,Fruver Cacique
+95,Supercarnes Jiménez S.A.S,Supercarnes Jiménez S.A.S,901373005,NIT,Calle 13 # 13-43,3183620442,San Gil,Supercarnes Jiménez S.A.S
+96,Wilfredo Alsina,La Brasa,13436094,Cédula de ciudadanía,Carrera 40 # 3-39,#ERROR!,Aguachica,Wilfredo Alsina La Brasa
+97,Central De Carnes 1,Central De Carnes Bambu,900397436,NIT,Cll 60 39 09 Fruver Mercado Campesino,3103324481,Barrancabermeja,Central De Carnes 1 Central De Carnes Bambu
+98,Central De Carnes 2,Central De Carnes Santa Ana,900397436-2,NIT,Puente Levadizo,,Barrancabermeja,Central De Carnes 2 Central De Carnes Santa Ana
+99,Central De Carnes 3,Central De Carnes Plaza Central,900397436-3,NIT,Plaza Central,,Barrancabermeja,Central De Carnes 3 Central De Carnes Plaza Central
+100,Tampico,Tampico,3165874961,NIT,Barranca,#ERROR!,Barrancabermeja,Tampico
+101,Lebrija,Lebrija Autopista,3165874981,Cédula de ciudadanía,Autopista,3165874961,Giron,Lebrija Lebrija Autopista
+102,Oscar Piedecuesta 9Na,Oscar Piedecuesta 9Na,3148756590,Cédula de ciudadanía,Cra 5 19-29,3148756590,Piedecuesta,Oscar Piedecuesta 9Na
+103,Wilson Montero,Distribuidora Avicola La Mejor,91257696,NIT,Cll 13 No. 23-38,6456244,Bucaramanga,Wilson Montero Distribuidora Avicola La Mejor
+104,Distribuidora Sasp,Distribuidora Sasp,DISTRIBUIDORA SASP,NIT,Cra 27 11 40,3128996393,Bucaramanga,Distribuidora Sasp
+105,Fernando San Alberto,Fernando San Alberto,37735910,Cédula de ciudadanía,San Alberto,#ERROR!,Aguachica,Fernando San Alberto
+106,Lomos Chatas Espumas Santander,Lomos Chatas Espumas Santander,3133806190,NIT,Vía Al Mar Kilometro 2N1-98,3114875896,Bucaramanga,Lomos Chatas Espumas Santander
+107,Laureles La Campiña,Laureles La Campiña,3169286178,Cédula de ciudadanía,Cra 36 # 29-35,3177543395,Giron,Laureles La Campiña
+108,Charcuteria Pamplona,Charcuteria Pamplona,3175653829,Cédula de ciudadanía,Pamplona Centro,#ERROR!,Pamplona,Charcuteria Pamplona
+109,Valeria Santa Rosa,Valeria Santa Rosa,16374930,Cédula de ciudadanía,Carrera 22 #14-34,#ERROR!,Bucaramanga,Valeria Santa Rosa
+110,Lomos Chatas Florida,Lomos Chatas Florida,3135498992,NIT,Calle6 #9-2A9-92 Florida,3135498992,Floridablanca,Lomos Chatas Florida
+111,Rionegro Lilibethh,Rionegro Lilibethh,18363920,Cédula de ciudadanía,Carrera 22 # 14-34,6719980,Bucaramanga,Rionegro Lilibethh
+112,Lebrija Campo Alegre,Lebrija Campo Alegre,17373930,Cédula de ciudadanía,Campo Alegre,6719980,Barrancabermeja,Lebrija Campo Alegre
+113,Martha Villa Candado,Martha Villa Villa Candado,3152275667,NIT,Cra15D104F13 Villa Candado,3158937271,Bucaramanga,Martha Villa Candado Martha Villa Villa Candado
+114,Dinamar,Dinamar,3235678902,NIT,Dinamar,3235678902,Bucaramanga,Dinamar
+115,Gabriela Kennedy,Distribuciones Gero / Gabriela Kennedy,3142546971,NIT,Cra13-8-29,3142546971,Bucaramanga,Gabriela Kennedy Distribuciones Gero / Gabriela Kennedy
+116,Jose David Rodriguez,La Barca - Piedecuesta,3204628686,Cédula de ciudadanía,Calle10 # 9-85,3204628686,Piedecuesta,Jose David Rodriguez La Barca - Piedecuesta
+117,Pezkinpollo,Pezkinpollo,18374992,Cédula de ciudadanía,Pamplona Centro,#ERROR!,Pamplona,Pezkinpollo
+118,Oro Negro,Oro Negro,17263929,Cédula de ciudadanía,Centro,#ERROR!,Barrancabermeja,Oro Negro
+119,Lebrija La Popa,Lebrija La Popa,16293919,Cédula de ciudadanía,Centro,#ERROR!,Giron,Lebrija La Popa
+120,La Gran Perfumeria,La Gran Perfumeria,3125171408,Cédula de ciudadanía,Calle 50 # 16-21,3125171408,Barrancabermeja,La Gran Perfumeria
+121,Laura Cevicheria Giron,Laura Cevicheria Giron,6163829,Cédula de ciudadanía,Cra 19 14C-06,#ERROR!,Giron,Laura Cevicheria Giron
+122,Yadira Plaza,Yadira Plaza,16273919,NIT,Plaza Cucuta,#ERROR!,Cucuta,Yadira Plaza
+123,Marucha,Marucha,17372919,Cédula de ciudadanía,Plaza Cenabastos,#ERROR!,Cucuta,Marucha
+124,Chamorro,Chamorro,3154318344,Cédula de ciudadanía,Carrera 22 # 14 - 34,3154318344,Bucaramanga,Chamorro
+125,Proveedora De Aves De Santander,Proveedora De Aves De Santander,901560937,NIT,Calle 23 # 11-23,3168774152,Bucaramanga,Proveedora De Aves De Santander
+126,Camilo Cediel,Cliente Firme,1102383542,Cédula de ciudadanía,Plaza Piedecuesta Puesto 1,3058173614,Piedecuesta,Camilo Cediel Cliente Firme
+127,Paisa Cucuta,Paisa Cucuta,72629297,Cédula de ciudadanía,Plaza Cucuta,#ERROR!,Cucuta,Paisa Cucuta
+128,Vicente 105,Vicente 105,3167444342,NIT,Calle 105 #23-42,3167444342,Bucaramanga,Vicente 105
+129,Daniel Espejo Vera,Daniel Espejo Vera,13716296,Cédula de ciudadanía,Calle 17 # 31 A 31,6324307,Bucaramanga,Daniel Espejo Vera
+130,Zuley Sanchez Perez,Zuley Sanchez,1.098.685.006,Cédula de ciudadanía,Cll 50#28-53,3138702768,Bucaramanga,Zuley Sanchez Perez Zuley Sanchez
+131,Luisa Ines Serrano,Container Food Company,37749193,Cédula de ciudadanía,Calle 32 # 28-73,3167436537,Bucaramanga,Luisa Ines Serrano Container Food Company
+132,Gloria Prada Girón,Gloria Prada Girón,3142527255,NIT,El Gallineral Girón,3142527255,Giron,Gloria Prada Girón
+133,Gustavo Adolfo Abril Valenzuela-Tabolo,Tabolo,91298120,Cédula de ciudadanía,Carrera 27 # 29-145 Local 502 B Cc Parque Caracoli,3003241609,Floridablanca,Gustavo Adolfo Abril Valenzuela-Tabolo Tabolo
+134,Omar Albarracin,Carnicería Y Charcuteria El Establo Pamplona,1005062472,Cédula de ciudadanía,Calle 8 #7-101,3227095374 o 3185702765,Pamplona,Omar Albarracin Carnicería Y Charcuteria El Establo Pamplona
+135,Marcos Fabian Soto Archila,Fruver La 5 / Marcos Fabian Soto Archila,3148756590-1,Cédula de ciudadanía,Cra 5 19-29,3148756591,Piedecuesta,Marcos Fabian Soto Archila Fruver La 5 / Marcos Fabian Soto Archila
+136,Restaurante Tavolo,Gustavo Adolfo Abril Valenzuela,91489567,Cédula de ciudadanía,Cra 27 # 29-145 Local 502,#ERROR!,Floridablanca,Restaurante Tavolo Gustavo Adolfo Abril Valenzuela
+137,Barrio Campestre,Barrio Campestre,613893020,Cédula de ciudadanía,Lebríja,305 4069017,Giron,Barrio Campestre
+138,Johan Pamplona,Johan Pamplona,7163729,Cédula de ciudadanía,Centro,321 4461213,Pamplona,Johan Pamplona
+139,Óscar Piedecuesta La 6,Óscar Piedecuesta La 6,3214167890,NIT,Calle6 -15-25,3214167890,Piedecuesta,Óscar Piedecuesta La 6
+140,Maria Stella Leal Alfonso,Los Rodriguez,28253357,Cédula de ciudadanía,Cll 22 # 23-26,3134154745,Bucaramanga,Maria Stella Leal Alfonso Los Rodriguez
+141,Edier Villamil Troya,La 54 - Edier Villamil,12436003,Cédula de ciudadanía,Barrancabermeja,3016250217,Barrancabermeja,Edier Villamil Troya La 54 - Edier Villamil
+142,Jaime Paipa,Jaime Paipa,61838369,Cédula de ciudadanía,Plaza Centro,31658745161,Bucaramanga,Jaime Paipa
+143,Yenis Yorley Navas,Yenis Navas,37391725,Cédula de ciudadanía,Cenabastos,3234847786,Cucuta,Yenis Yorley Navas Yenis Navas
+144,Guajiro,Guajiro,1098654678,NIT,Plaza San Francisco,3214531253,Bucaramanga,Guajiro
+145,Raices Cucuta,Restaurante Raices,18373920,Cédula de ciudadanía,Villa Del Rosario,313 6142939,Cucuta,Raices Cucuta Restaurante Raices
+146,Fruver Provenza,Fruver Provenza,3203742959,NIT,Calle 105#21-57 Provenza,3229441205,Bucaramanga,Fruver Provenza
+147,Deyanira Duran Rodriguez,Carnes La Serrania,63467839,Cédula de ciudadanía,Avenida 52 # 61-10,3165371919,Barrancabermeja,Deyanira Duran Rodriguez Carnes La Serrania
+148,Carnes Santacruz Sas,Carnes Santacruz Sas,900326452,NIT,Cra 18 No. 34-53,3136044501,Bucaramanga,Carnes Santacruz Sas
+149,Elsa Lagos,Elsa Lagos,3168202562,NIT,Cra6 #42-16 Lagos,3168202562,Floridablanca,Elsa Lagos
+150,Carnicería Almeyda,Carnicería Almeyda,3004000002,NIT,Pamplona,3004000002,Pamplona,Carnicería Almeyda
+151,Hotel Dan,Hotel Dann,24689533,NIT,Cabecera,3165874961,Bucaramanga,Hotel Dan Hotel Dann
+152,Esperanza Molano,Esperanza Molano - Fruver,3046040343,Cédula de ciudadanía,Cra 17A 56-13,3046040343,Bucaramanga,Esperanza Molano Esperanza Molano - Fruver
+153,Endi Sas,Jairo Hernandez Barranca / Endi Sas,3027487897,Cédula de ciudadanía,Calle55 #18A-20,3027487897,Barrancabermeja,Endi Sas Jairo Hernandez Barranca / Endi Sas
+154,Nicolas Cifuentes,Nicolas Cifuentes,17294929,Cédula de ciudadanía,Unicentro,3165874961,Cucuta,Nicolas Cifuentes
+155,Victoria Pamplona,Victoria Pamplona,3138214523,NIT,Pamplona,3138214523,Pamplona,Victoria Pamplona
+156,Andrés La Quinta,Compañia De Productos Alimenticios Nortcarnicos Sas,3214192614,NIT,Cucuta,3214192614,Cucuta,Andrés La Quinta Compañia De Productos Alimenticios Nortcarnicos Sas
+157,Ricardo Gonzalez,Ricardo Gonzalez,619482719,Cédula de ciudadanía,Prados Del Este,3165874961,Cucuta,Ricardo Gonzalez
+158,Carnicería Y Char Pamplona,Carnicería Y Char Pamplona,163739299,Cédula de ciudadanía,Centro,3165874961,Pamplona,Carnicería Y Char Pamplona
+159,Cevicheria Ceci,Cevicheria Ceci,17829279,Cédula de ciudadanía,Barrio Ceci,316574961,Cucuta,Cevicheria Ceci
+160,Maria Fernanda Rangel Mantilla,Taganga Cocina De Playa,1102369764-4,Cédula de ciudadanía,Cr 37 # 54-12,3137464927,Bucaramanga,Maria Fernanda Rangel Mantilla Taganga Cocina De Playa
+161,El Cocechero,Edwin Javier Botero,193837910,Cédula de ciudadanía,Avenida Cero,3165874961,Cucuta,El Cocechero Edwin Javier Botero
+162,Oscar Herrera,Oscar Herrera Cucuta,16823010,Cédula de ciudadanía,Anillo Vial,3165874961,Cucuta,Oscar Herrera Oscar Herrera Cucuta
+163,Jcarnes Finas/Inversiones Amed Sas,Jcarnes Finas/Inversiones Amed Sas,17382910,Cédula de ciudadanía,Cra 20 # 52 - 71,3165874961-3115166515,Barrancabermeja,Jcarnes Finas/Inversiones Amed Sas
+164,Magola Arevalo/Bronwday Restaurante,Bronwday Restaurante,10276349,NIT,Calle36 #44,312548051,Bucaramanga,Magola Arevalo/Bronwday Restaurante Bronwday Restaurante
+165,Restaurante Juanmar Sas - Socorro,Hernando Rincon Santos - Socorro,901840472,NIT,Socorro,3102504616,San Gil,Restaurante Juanmar Sas - Socorro Hernando Rincon Santos - Socorro
+166,G3 Holdins Sas,G3 Holding Sas,189173920,Cédula de ciudadanía,Provincia De Soto,317 8577810,Giron,G3 Holdins Sas G3 Holding Sas
+167,Capilla Resto Bar,Deiber Medina,3103324398,NIT,Cra 5#8B-29,3103324398,Pamplona,Capilla Resto Bar Deiber Medina
+168,Ela Restaurante,Ela Restaurante,17183910,Cédula de ciudadanía,Centro Agustin Codazi,3165874961,Aguachica,Ela Restaurante
+169,Carnicería Real De Minas,Carnicería Real De Minas,3184765214,NIT,Transversal 62#28-29 Real De Minas,3214268377,Bucaramanga,Carnicería Real De Minas
+170,Mauricio Albarracín,Cerrito Santander/Mauricio Albarracín,mauricio alvarracin,Cédula de ciudadanía,Pamplona,3104678570,Pamplona,Mauricio Albarracín Cerrito Santander/Mauricio Albarracín
+171,Esperanza Bolano,Fruver,Esperanza,NIT,Cra 17A #56-13,3046040343,Bucaramanga,Esperanza Bolano Fruver
+172,Fruver Florida,Fruver Florida,3134255672,NIT,Calle200#12-438,3136394863,Floridablanca,Fruver Florida
+173,Marina Del Puerto,Yolanda Florez Blandon/Marina Del Puerto,1682939191,Cédula de ciudadanía,Centro,3165874961,Barrancabermeja,Marina Del Puerto Yolanda Florez Blandon/Marina Del Puerto
+174,Jhonny Picon,Restaurante Caracolí Pailitas,3203326331,NIT,Pailitas,3203326331,Bucaramanga,Jhonny Picon Restaurante Caracolí Pailitas
+175,Distribuciones Jj,Distribuciones Jj,3216783456,Cédula de ciudadanía,Carrera 19 # 44 - 03 La Trinida,3186308511,Floridablanca,Distribuciones Jj
+176,Micro Mercado La Joya,Micro Mercado La Joya,3226789021,Cédula de ciudadanía,Carrera15 Calle109B Cancha Dandgon,3177147970,Bucaramanga,Micro Mercado La Joya
+177,Fruver La 33 / Yamile Leon Castellanos,Fruver La 33 / Yamile Leon Castellanos,Fruver la 33,NIT,Cra 33#41-17,3135214212,Bucaramanga,Fruver La 33 / Yamile Leon Castellanos
+178,Dulcinea Cocina,Dulcinea Cocina,18372910,Cédula de ciudadanía,Cra 37 38-04,310 8594207,Bucaramanga,Dulcinea Cocina
+179,El Gran Pez,El Gran Pez,3162352118,NIT,Plaza San Francisco,3162352118,Bucaramanga,El Gran Pez
+180,Pedro Mercantil Girardo,Pedro Mercantil Girardo,3177131010,NIT,Cancha Girardo,3177131010,Bucaramanga,Pedro Mercantil Girardo
+181,El Rancho Carnicería,El Rancho Carniceria,102927190,Cédula de ciudadanía,Calle Real Pamplona,310 2219237,Cucuta,El Rancho Carnicería El Rancho Carniceria
+182,Restaurante Gastro Bar El Espejo,Restaurante Gastro Bar El Espejo/Matanza,3118138123,Cédula de ciudadanía,Matanza,3118138123,Bucaramanga,Restaurante Gastro Bar El Espejo Restaurante Gastro Bar El Espejo/Matanza
+183,Supermercado Comultrasan,Supermercado Comultrasan,3225678902,NIT,Calle 103#52-34 Provenza,3225678902,Bucaramanga,Supermercado Comultrasan
+184,Edinson La Rota,Fruver Tejadito,1102386684,Cédula de ciudadanía,Tejadito Piedecuesta,3229441205,Piedecuesta,Edinson La Rota Fruver Tejadito
+185,Karen Montañez,Karen Montañez,172910100,Cédula de ciudadanía,Conjunto Jardín Del Este C18,#ERROR!,Cucuta,Karen Montañez
+186,Guillermo Bejarano,Guillermo Bejarano,3152910310,NIT,Pinares Campestre Casa F-19,3152910310,Piedecuesta,Guillermo Bejarano
+187,Sonia Lebríja,Sonia Lebríja,17291010,Cédula de ciudadanía,Restaurante,3165874961,Barrancabermeja,Sonia Lebríja
+188,Carnes Finas Real De Minas,Carnes Finas Real De Minas,3187020037,NIT,Porto Real Transv 62N6-29 Local 3,3187020037,Bucaramanga,Carnes Finas Real De Minas
+189,Emilce Orozco,Supermercado Avícola Y Granero,3163075072,NIT,Cra8#12-65 Barrio Centro Lebrija,3163075072,Giron,Emilce Orozco Supermercado Avícola Y Granero
+190,Javier Centeno,Carnes Super Todo,3156435446,NIT,Carrera 9-8Par,3156435446,Giron,Javier Centeno Carnes Super Todo
+191,Deyanira Duran,Deyanira La Serrania Bucaramanga,1095806373,Cédula de ciudadanía,Cll 32 # 34-18,3165371919,Bucaramanga,Deyanira Duran Deyanira La Serrania Bucaramanga
+192,Jhon Lizarazo,Restaurante Fogón Del Pingo,3164407485,NIT,Calle17E58-08,3164407485,Bucaramanga,Jhon Lizarazo Restaurante Fogón Del Pingo
+193,Andrés,Micro Mercado Barichara,3045739266,NIT,Cra15#109A-05,3045739266,Bucaramanga,Andrés Micro Mercado Barichara
+194,Luis Giraka,La Lomeria,3186680010,NIT,Cra 35 24-112,3186680010,Bucaramanga,Luis Giraka La Lomeria
+195,Andrea Katherine Barranco,Mercantil Family Campanaso,3217521029,NIT,Calle 59-16-19,3217521029,Floridablanca,Andrea Katherine Barranco Mercantil Family Campanaso
+196,Paola Bayona,La Despensa Super,3183476168,NIT,Calle12#9-32,3183476168,Bucaramanga,Paola Bayona La Despensa Super
+197,Procesos Pezcaderia,Bodega Pezcaderia,901246730-00,NIT,Carrera 22 # 14 - 34,607889999,Bucaramanga,Procesos Pezcaderia Bodega Pezcaderia
+198,Yised Andrea,El Bufeet,3045518195,NIT,Calle 4 17-20,3045518195,Piedecuesta,Yised Andrea El Bufeet
+199,Rafael Montaguth,Rafael Montaguth,3134420810,Cédula de ciudadanía,Enviar Flotacachira,3134420810,Bucaramanga,Rafael Montaguth
+200,Miguel Alvarez Cucuta,Miguel Alvarez Cucuta,11098686680,Cédula de ciudadanía,Cucuta,3165874961,Cucuta,Miguel Alvarez Cucuta
+201,Restores Jad S.A.S.,El Sancocho De Nando / Restores Jad S.A.S.,3014600321,NIT,Cra12 33-64,3014600321,Bucaramanga,Restores Jad S.A.S. El Sancocho De Nando / Restores Jad S.A.S.
+202,Andres,Micro Mercado Barichara,102567489,NIT,Cra15#109A-05,3045739266,Bucaramanga,Andres Micro Mercado Barichara
+203,Andrea Katherine Barranco,Mercantil Family Cumbre,10982644,NIT,Calle 30#10E58,#ERROR!,Floridablanca,Andrea Katherine Barranco Mercantil Family Cumbre
+204,Hernando Parrilla / Cesar Joya,Cesar Agusto Joya Florez,1098696814,Cédula de ciudadanía,Cl 15 # 18-28,3168245038,Bucaramanga,Hernando Parrilla / Cesar Joya Cesar Agusto Joya Florez
+205,Andrea Katherine Barranco,Mercantil Ahorro,1093779674,NIT,Calle 58 # 14-21,3004674946,Bucaramanga,Andrea Katherine Barranco Mercantil Ahorro
+206,Andrea Katherine Barranco,Mercantil Soy Piedecuesta,109779674,NIT,Carrera 5# 9-54,3132748579,Piedecuesta,Andrea Katherine Barranco Mercantil Soy Piedecuesta
+207,Edit Johanna Castillo,Distribuidora Dani,1098649340,Cédula de ciudadanía,Calle 26 # 10-38,3185964552,Bucaramanga,Edit Johanna Castillo Distribuidora Dani
+208,La Barca Del Pacifico / Alfredo Aragon,La Barca Del Pacifico / Alfredo Aragon,1013647092,Cédula de ciudadanía,Calle 15 # 23-01,1111,Bucaramanga,La Barca Del Pacifico / Alfredo Aragon
+209,Aide,Mercantil Express Diamante,90124832-5,NIT,Av89# 23-99,318 8011764,Bucaramanga,Aide Mercantil Express Diamante
+210,Aide,Mercantil Provenza,901248324-5,NIT,Cr 22# 106-35,318 8011764,Bucaramanga,Aide Mercantil Provenza
+211,Pez Wuicho,Pez Wuicho,3223572295,NIT,Los Patios,3223572295,Cucuta,Pez Wuicho
+212,Aide,Mercantil Express Sas / Girardot,901248324-52,NIT,Carrera 6# 25-14,318 8011764,Bucaramanga,Aide Mercantil Express Sas / Girardot
+213,Oscar Cardenas,Del Campo Fruver,125-1,NIT,Calle 117 # 20A-08,314 2571239,Bucaramanga,Oscar Cardenas Del Campo Fruver
+214,Jhon Jeres,Hacienda Isabel Hotel Campestre Sas,3132199925,NIT,Km 3 Via El Ecopetrol Vda Agua Bonita,3132199925,Bucaramanga,Jhon Jeres Hacienda Isabel Hotel Campestre Sas
+215,Gerardo Gonzales,Los Tres Marineros,3008291126,NIT,Cra 12 # 28-15,3008291126,Bucaramanga,Gerardo Gonzales Los Tres Marineros
+216,Margarita,Pezcaderia El Carrizal,1102548839,Cédula de ciudadanía,Carrera 22C No 22A 51,315 4771991,Giron,Margarita Pezcaderia El Carrizal
+217,Aide,Mercantil Provenza,901248324-53,NIT,Carrera 22# 106-35,3167354871,Bucaramanga,Aide Mercantil Provenza
+218,Fernando Barrero,Merkexpress,3242017109,NIT,Avenida Circunvalar 35 #92-55 Cacique Ipana,3242017109,Floridablanca,Fernando Barrero Merkexpress
+219,Elsa Fernandez,Elsa Fernandez,63559251,Cédula de ciudadanía,Carrera 28 # 48 - 21 Apto 601 Edificio El Puente,320 8234597,Bucaramanga,Elsa Fernandez
+220,Natalia Gómez,Cortes Y Carnes,1102374188,Cédula de ciudadanía,Calle 8 N 194 Local 3 Conjunto Decamerón,300 5972512,Piedecuesta,Natalia Gómez Cortes Y Carnes
+221,Luis Alfredo Riaño,Súper Logística Bga Sas,900751931,NIT,Cr 31# 52B-160,3142462178,Bucaramanga,Luis Alfredo Riaño Súper Logística Bga Sas
+222,Gloria Gamboa,Gloria Gamboa,28049180,Cédula de ciudadanía,Calle 108 # 22A -17,3124796183,Bucaramanga,Gloria Gamboa
+223,Marcela Gallo,Marcela Gallo,52494286,Cédula de ciudadanía,Calle 31 24-68 Torres De Cañaveral Etapa 1. Torre 1 Apartamento 404,311 3155257,Bucaramanga,Marcela Gallo
+224,Luis Alfonso Matera,La Toscana,37456941,NIT,Avenida El Jardin Casa 1A Brr El Jardin,3044747999,Bucaramanga,Luis Alfonso Matera La Toscana
+225,Edit Hernández,Carnes De Calidad,1097610487,Cédula de ciudadanía,Cr4N # 7N-77,3157272254,Piedecuesta,Edit Hernández Carnes De Calidad
+226,Ana Belen Arciniegas Portilla,La Pioja,37754839,Cédula de ciudadanía,Centro,316 2433902,Bucaramanga,Ana Belen Arciniegas Portilla La Pioja
+227,Luis Fernando Vergas Murillo,Surticarnes Bucarica,5656958,Cédula de ciudadanía,Sector 9 Bloque 14-06 Local 101A,3219237579,Floridablanca,Luis Fernando Vergas Murillo Surticarnes Bucarica
+228,Tatiana,Micromercado San Alonso- Fruver San Alonso,3005411078,Cédula de ciudadanía,Calle 18 # 29-35,3005411078,Bucaramanga,Tatiana Micromercado San Alonso- Fruver San Alonso
+229,Elsa María Acosta,Procarnes Santander,1102387884,Cédula de ciudadanía,Cr4 # 1Nd- 70 Local 1 Entreparques,315 6416637,Piedecuesta,Elsa María Acosta Procarnes Santander
+230,Julio González Gandia,M&T Restauran Sas,901857854-1,NIT,Carrera 35A # 46-106,#ERROR!,Bucaramanga,Julio González Gandia M&T Restauran Sas
+231,Ángel Sánchez,Ángel Sánchez,1091666977,Cédula de ciudadanía,Avenida 0# 20-41 Conjunto Villa Parque Casa 45,3204581544,Cucuta,Ángel Sánchez
+232,Edgar Rueda Gomez,Egdar Rueda,5595870,Cédula de ciudadanía,Recogen,3143396631,Bucaramanga,Edgar Rueda Gomez Egdar Rueda
+233,Jonathan Josué Duran,Maxicarnes El Mono,102367111,Cédula de ciudadanía,Carre4# Diagonal 4A-10,3143811077,Piedecuesta,Jonathan Josué Duran Maxicarnes El Mono
+234,Juan Rojas,Truch Colombia,3005253866,NIT,Cra 28 #55A 42,3005253866,Bucaramanga,Juan Rojas Truch Colombia
+235,Viagni Yohana Rincón Carrascal,Mercantil Villamil,901293770-8,NIT,Calle 14B# 17E-52,320 3647924,Giron,Viagni Yohana Rincón Carrascal Mercantil Villamil
+236,Mora Boneth Blanca Nelly,Fundación Neuro Saber,900852060-2,NIT,Km10 Aut Vda Menzuly,3154934236,Piedecuesta,Mora Boneth Blanca Nelly Fundación Neuro Saber
+237,Librada Luna,Luna,63499423,Cédula de ciudadanía,Calle 18 # 15-37,3142631635,Bucaramanga,Librada Luna Luna
+238,Marcela Mendez,Marcela Staicy Mendez / Campanazo,3166902459,NIT,Cra 19 58 68,3166902459,Floridablanca,Marcela Mendez Marcela Staicy Mendez / Campanazo
+239,Luz Mari Carbajal,Pesquera Luz Y Mar,37619033,Cédula de ciudadanía,Calle 12 #5-97,315 2198288,Piedecuesta,Luz Mari Carbajal Pesquera Luz Y Mar
+240,El Parnaso,El Parnaso,1098641386,Cédula de ciudadanía,Calle 111 No. 33A- 02,3184201506,Bucaramanga,El Parnaso
+241,Jhonny Alfonso Picon,Restaurante Caracoli,6794140,Cédula de ciudadanía,Kilometro 1 Carretera Central Via Bucaramanga,3203326331,Aguachica,Jhonny Alfonso Picon Restaurante Caracoli
+242,Samay Andrea Tapia,Samay Andrea Tapia,1057544514,Cédula de ciudadanía,Calle 60 # 7-05,3156386038,Bucaramanga,Samay Andrea Tapia
+243,Edgar Rueda,Rueda,3143396631,NIT,Recojen,3143396631,Bucaramanga,Edgar Rueda Rueda
+244,Antonio Sierra,Antonio,4301240,Cédula de ciudadanía,Saravena,3138336278,Bucaramanga,Antonio Sierra Antonio
+245,Juan David Angarita,Disfruver,1095941524,Cédula de ciudadanía,Calle 20A # 19-20,3224271618,Giron,Juan David Angarita Disfruver
+246,Maria Imelda Rojas,Maria Imelda Rojas/ Llano Grande Charala- Restaurante,37705685,Cédula de ciudadanía,Oficina Cootrasangil Charala - Plazuela,3123861720,Bucaramanga,Maria Imelda Rojas Maria Imelda Rojas/ Llano Grande Charala- Restaurante
+247,Elsa Rueda Zárate,Eventos Maravillosos,63342317,Cédula de ciudadanía,Via Piedecuesta Florida Subiendo Por La Sede Compran,318 7757984,Piedecuesta,Elsa Rueda Zárate Eventos Maravillosos
+248,Monica Ximena Rangel,Dulce Pecado,635619056,Cédula de ciudadanía,Cabecera,3134438411,Bucaramanga,Monica Ximena Rangel Dulce Pecado
+249,Oscar,Oscarnes Pdp,1102351707,Cédula de ciudadanía,Cra 6# 19-11,314 8756590,Piedecuesta,Oscar Oscarnes Pdp
+250,Esperanza Ardila Jaimes,Restaurante Arauca / Esperanza Ardila Jaimes,37934500,Cédula de ciudadanía,Cl 27 # 17-39 Brr San Luis,3143561808,Bucaramanga,Esperanza Ardila Jaimes Restaurante Arauca / Esperanza Ardila Jaimes
+251,Hnas Bethlemitas,Hnas Bethlemitas,800020449,NIT,Calle 39A 18A-37 Teusaquillo,000 2853270,Bucaramanga,Hnas Bethlemitas
+252,Delicarnes,Delicarnes,3165005465,Cédula de ciudadanía,Calle 13 # 23-75,3165005465,Bucaramanga,Delicarnes
+253,Ramon Lopez,Batallon,3208532867,NIT,Calle 14 Cra 32 C,3208532867,Bucaramanga,Ramon Lopez Batallon
+254,Hotel Super Estrellas,Hotel Gold Stars Sa.S,9016478524,NIT,Cra 8 # 6-19 Sector Comercial,3241048772,Barrancabermeja,Hotel Super Estrellas Hotel Gold Stars Sa.S
+255,William Garcia Buitrago,William Garcia Buitrago,88214987,Cédula de ciudadanía,Bucaramanga,3022365201,Bucaramanga,William Garcia Buitrago
+256,Isidro Jimenez,Isidro Jimenez,91071682,Cédula de ciudadanía,Plaza De Mercado Torcoroma,3124485577,Barrancabermeja,Isidro Jimenez
+257,Deilys Yilena Rincón Villegas,Autoservicio Mercar Piedecuesta,10986753016,NIT,Cll 17 Frente Al Conjunto Miraflores,317 2464658,Piedecuesta,Deilys Yilena Rincón Villegas Autoservicio Mercar Piedecuesta
+258,Carlos Ivan,Carlos Ivan,91344885,Cédula de ciudadanía,Cll 7# 17-12,312 8373380,Piedecuesta,Carlos Ivan
+259,Deilys Yilena Rincón Villegas,Merkar Coaviconsa,10986753016-2,NIT,Cra 14 # 103B-20,313 4756972,Bucaramanga,Deilys Yilena Rincón Villegas Merkar Coaviconsa
+260,Pablo Emilio Soto,Pablo Emilio Soto Toro,211,Cédula de ciudadanía,Carrera 22 # 14-34,3142186909,Bucaramanga,Pablo Emilio Soto Pablo Emilio Soto Toro
+261,Lucely Benitez Mayorga,Lucely Benitez,37651784,Cédula de ciudadanía,Calle 8 Avenida 6 - 20,3125874160,Bucaramanga,Lucely Benitez Mayorga Lucely Benitez
+262,Maritza Montoya,Abastos,1098616119,Cédula de ciudadanía,Abastos,3176609516,Bucaramanga,Maritza Montoya Abastos
+263,Hotel Chicamocha,Inversora Hotelera Colombiana Sa,890203975,NIT,Cra 32 # 34-28,3213459551,Bucaramanga,Hotel Chicamocha Inversora Hotelera Colombiana Sa
+264,Hotel Chicamocha,Inversora Hotelera Colombia S.A,8902039757,NIT,Calle 32# 34-28,312 3857688,Bucaramanga,Hotel Chicamocha Inversora Hotelera Colombia S.A
+265,Maritza Montoya,Impormar,1098,Cédula de ciudadanía,Central De Abastos Bucaramanga,3188017221,Bucaramanga,Maritza Montoya Impormar
+266,Surtiverduras La Economia Del Sur / Ruth Yamile,Surtiverduras La Economia Del Sur / Ruth Yamile,308830552,NIT,Cl 8 13 40 Esquina,3175482382,Bucaramanga,Surtiverduras La Economia Del Sur / Ruth Yamile
+267,Jose Domingo,Pesquera Mar Azul,91069430,NIT,Cra 38A#48A -64,3187082004,Bucaramanga,Jose Domingo Pesquera Mar Azul
+268,Gloria,Hotel Las Nieves,901817433,NIT,Cra 30 # 71,3162674990,Giron,Gloria Hotel Las Nieves
+269,Shirley Yepez Gutierrez,Jeison Kennedy,10647073383,Cédula de ciudadanía,Calle 7N # 12-85,314 8568184,Bucaramanga,Shirley Yepez Gutierrez Jeison Kennedy
+270,901246730-3,Mercadeo,MERCADEO,Cédula de ciudadanía,Carrera 22 # 14 - 34,6778888,Bucaramanga,901246730-3 Mercadeo
+271,Irgen Caballero Rangel,Mercantil La Canasta,495555563,NIT,Circunvalar 29 # 32-46,3224621968,Floridablanca,Irgen Caballero Rangel Mercantil La Canasta
+272,Irgen Caballero Rangel,Mercantil Plus Mutis,49555563,NIT,Cra 2W# 55-11,321 8969535,Bucaramanga,Irgen Caballero Rangel Mercantil Plus Mutis
+273,Irgen Caballero Rangel,Mercantil Norte,495555563-1,NIT,Frente A Espuma Santander,317 4311062,Bucaramanga,Irgen Caballero Rangel Mercantil Norte
+274,Jessica Castro,Jessica Castro,12345666,Cédula de ciudadanía,Plaza Centro,666666666,Bucaramanga,Jessica Castro
+275,La Despensa Bodega,La Despensa Bodega,3183476168-2,Cédula de ciudadanía,Calle 12 # 9 32,3183476168,Barrancabermeja,La Despensa Bodega

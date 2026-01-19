@@ -1,0 +1,503 @@
+<script>
+    // --- CONFIGURACIÓN Y ESTADO ---
+    let currentType = 'DOMICILIOS';
+    let isEditMode = false;
+    let currentEditId = null;
+    let currentEditRowIndex = null;
+    // Inicializamos appData con arrays vacíos para evitar errores de carga
+    let appData = {
+        clientesBodega: [],
+        clientesPdv: [],
+        ciudades: [],
+        vendedores: [],
+        mediosPago: []
+    };
+    let clientMap = { 'PDV': {}, 'BODEGA': {} };
+
+    // --- INICIALIZACIÓN ---
+    window.onload = () => {
+        // 1. Cargar datos del servidor
+        loadFormData();
+        // 2. Renderizar pestaña inicial (aunque los datos no hayan llegado aún)
+        showTab('DOMICILIOS');
+    };
+
+    function loadFormData() {
+        const loader = document.getElementById('loader');
+        if (loader) loader.style.display = 'flex';
+
+        google.script.run
+            .withSuccessHandler(data => {
+                console.log('Datos recibidos del servidor:', data); // Para depuración
+                appData = data;
+
+                // Crear índices para búsqueda rápida
+                if (data.clientesPdv) {
+                    clientMap['PDV'] = data.clientesPdv.reduce((map, obj) => {
+                        map[obj.nombre] = obj;
+                        return map;
+                    }, {});
+                }
+                if (data.clientesBodega) {
+                    clientMap['BODEGA'] = data.clientesBodega.reduce((map, obj) => {
+                        map[obj.nombre] = obj; // Ojo: aseguramos que obj.nombre exista en el servidor
+                        return map;
+                    }, {});
+                }
+
+                // Refrescar la pestaña actual con los datos ya cargados
+                showTab(currentType);
+
+                if (loader) loader.style.display = 'none';
+            })
+            .withFailureHandler(error => {
+                console.error('Error cargando datos:', error);
+                if (loader) loader.style.display = 'none';
+                alert('Error de conexión: No se pudieron cargar las listas desplegables.');
+            })
+            .getFormData();
+    }
+
+    // --- NAVEGACIÓN ---
+    function showTab(type) {
+        currentType = type;
+        console.log('Cambiando a pestaña:', type);
+
+        // Actualizar clases de botones (Visual)
+        document.querySelectorAll('.nav-link').forEach(btn => btn.classList.remove('active'));
+        // Busca el botón que contenga el texto del tipo (ej: "DOMICILIOS")
+        const navButtons = Array.from(document.querySelectorAll('.nav-link'));
+        const activeButton = navButtons.find(b => b.innerText.toUpperCase().includes(type === 'BODEGA' ? 'BODEGA' : type === 'PDV' ? 'PDV' : type));
+        if (activeButton) activeButton.classList.add('active');
+
+        // Actualizar Título
+        document.getElementById('form-title').innerText = 'Registro de ' + type;
+
+        // Limpiar y regenerar filas
+        const container = document.getElementById('rows-container');
+        container.innerHTML = '';
+        addRow(); // Agregar primera fila
+
+        // Actualizar tabla de resumen
+        refreshSummary();
+
+        // Manejo de Vistas (Dashboard vs Formulario)
+        if (type === 'DASHBOARD') {
+            document.getElementById('dashboard-container').style.display = 'block';
+            document.getElementById('form-container').style.display = 'none';
+            loadDashboard();
+        } else {
+            document.getElementById('dashboard-container').style.display = 'none';
+            document.getElementById('form-container').style.display = 'block';
+            cancelEditMode(); // Salir de edición si cambiamos de pestaña
+        }
+    }
+
+    // --- GESTIÓN DE FILAS ---
+    function addRow() {
+        const container = document.getElementById('rows-container');
+        if (container.children.length >= 10) return alert('Límite de 10 registros alcanzado.');
+
+        const div = document.createElement('div');
+        div.className = 'dynamic-row row g-2 align-items-end border-bottom pb-2 mb-2';
+
+        // Inyectar HTML según el tipo actual
+        div.innerHTML = getFieldsTemplate(currentType) +
+            `<div class="col-md-1 text-center">
+                        <button class="btn btn-outline-danger btn-sm" onclick="this.closest('.dynamic-row').remove()" title="Borrar">
+                            <i class="fas fa-trash"></i>
+                        </button>
+                     </div>`;
+
+        container.appendChild(div);
+    }
+
+    // --- GENERADOR DE CAMPOS (CORE) ---
+    function getFieldsTemplate(type) {
+        const today = new Date().toISOString().split('T')[0];
+
+        // Helpers para evitar errores si los datos son null
+        const safeList = (list) => Array.isArray(list) ? list : [];
+
+        // 1. PLANTILLA DOMICILIOS
+        if (type === 'DOMICILIOS') {
+            return `
+        <div class="col-md-3">
+            <label class="form-label small text-muted">Cliente (PDV)</label>
+            <input list="dl-pdv" class="form-control" name="idClientePdv" placeholder="Buscar..." onchange="autoFillPdv(this)" autocomplete="off">
+            <datalist id="dl-pdv">${safeList(appData.clientesPdv).map(c => `<option value="${c.nombre}">`).join('')}</datalist>
+        </div>
+        <div class="col-md-2">
+            <label class="form-label small text-muted">Dirección</label>
+            <input type="text" class="form-control autofill-dir" name="direccion">
+        </div>
+        <div class="col-md-2">
+            <label class="form-label small text-muted">Ciudad</label>
+            <select class="form-select autofill-city" name="ciudad">
+                <option value="">Seleccionar...</option>
+                ${safeList(appData.ciudades).map(c => `<option value="${c}">${c}</option>`).join('')}
+            </select>
+        </div>
+        <div class="col-md-2">
+             <label class="form-label small text-muted">Teléfono</label>
+             <input type="number" class="form-control autofill-tel" name="telefono" placeholder="300...">
+        </div>
+        <div class="col-md-2">
+             <label class="form-label small text-muted">Barrio</label>
+             <input type="text" class="form-control" name="barrio">
+        </div>
+        <div class="col-md-12 row g-2 mt-1"> <div class="col-md-2">
+                <label class="form-label small text-muted">Factura</label>
+                <input type="text" class="form-control" name="factura">
+            </div>
+            <div class="col-md-2">
+                <label class="form-label small text-muted">Valor</label>
+                <input type="number" class="form-control" name="valor" min="0">
+            </div>
+             <input type="hidden" name="medioPago" value="Efectivo">
+             <input type="hidden" name="fecha" value="${today}">
+        </div>
+      `;
+        }
+
+        // 2. PLANTILLA VENTAS (CORREGIDA)
+        else if (type === 'VENTAS') {
+            return `
+    <div class="col-md-2">
+      <label class="form-label small text-muted">Vendedor</label>
+      <select class="form-select" name="vendedor">
+                    ${safeList(appData.vendedores).map(v => `<option value="${v}">${v}</option>`).join('')}
+                  </select>
+    </div>
+    <div class="col-md-3">
+      <label class="form-label small text-muted">Cliente Bodega</label>
+      <input list="dl-bodega" class="form-control" name="idClienteBodega" placeholder="Buscar..." autocomplete="off">
+      <datalist id="dl-bodega">${safeList(appData.clientesBodega).map(c => `<option value="${c.nombre}">
+          `).join('')}</datalist>
+    </div>
+    <div class="col-md-1">
+      <label class="form-label small text-muted">Factura</label>
+      <input type="text" class="form-control" name="factura">
+    </div>
+    <div class="col-md-2">
+      <label class="form-label small text-muted">Pago</label>
+      <select class="form-select" name="tipoPago">
+                    ${safeList(appData.mediosPago).map(m => `<option value="${m}">${m}</option>`).join('')}
+                  </select>
+    </div>
+    <div class="col-md-2">
+      <label class="form-label small text-muted">Tipo Cliente</label>
+      <select class="form-select" name="tipoCliente" onchange="handleClientTypeChange(this)">
+                    <option value="Antiguo" selected>Antiguo</option>
+                    <option value="Nuevo">Nuevo</option>
+                  </select>
+    </div>
+    <div class="col-md-2">
+      <label class="form-label small text-muted">Prod. Nuevos</label>
+      <select class="form-select" name="productos">
+                    <option value="No" selected>No</option>
+                    <option value="Si">Si</option>
+                  </select>
+    </div>
+    <div class="col-md-2 mt-2">
+      <label class="form-label small text-muted">Valor</label>
+      <input type="number" class="form-control" name="valor" min="0">
+    </div>
+    <input type="hidden" name="fecha" value="${today}">
+          `;
+        }
+
+        // 3. PLANTILLA BODEGA (Registro de Cliente)
+        else if (type === 'BODEGA') {
+            return `
+        <div class="col-md-3">
+            <label class="form-label small text-muted">Nombre Cliente</label>
+            <input type="text" class="form-control" name="cliente" required>
+        </div>
+        <div class="col-md-3">
+            <label class="form-label small text-muted">Razón Social</label>
+            <input type="text" class="form-control" name="razonSocial">
+        </div>
+        <div class="col-md-2">
+            <label class="form-label small text-muted">ID / NIT</label>
+            <input type="text" class="form-control" name="identificacion">
+        </div>
+        <div class="col-md-2">
+            <label class="form-label small text-muted">Teléfono</label>
+            <input type="number" class="form-control" name="telefono">
+        </div>
+        <div class="col-md-2">
+            <label class="form-label small text-muted">Ciudad</label>
+            <select class="form-select" name="ciudad">
+                ${safeList(appData.ciudades).map(c => `<option value="${c}">${c}</option>`).join('')}
+            </select>
+        </div>
+        <div class="col-md-12 mt-2">
+            <input type="text" class="form-control" name="direccion" placeholder="Dirección Completa">
+        </div>
+      `;
+        }
+
+        // 4. PLANTILLA PDV (Registro de Cliente)
+        else if (type === 'PDV') {
+            return `
+        <div class="col-md-4">
+            <label class="form-label small text-muted">Nombre Completo</label>
+            <input type="text" class="form-control" name="nombre" required>
+        </div>
+        <div class="col-md-3">
+            <label class="form-label small text-muted">Ciudad</label>
+            <select class="form-select" name="ciudad">
+                 ${safeList(appData.ciudades).map(c => `<option value="${c}">${c}</option>`).join('')}
+            </select>
+        </div>
+        <div class="col-md-3">
+            <label class="form-label small text-muted">Dirección</label>
+            <input type="text" class="form-control" name="direccion">
+        </div>
+        <div class="col-md-2">
+            <label class="form-label small text-muted">Teléfono</label>
+            <input type="number" class="form-control" name="telefono">
+        </div>
+      `;
+        }
+
+        return '<div class="alert alert-warning">Error: Tipo de formulario no reconocido.</div>';
+    }
+
+    // --- LÓGICA DE AUTOCOMPLETADO ---
+    function autoFillPdv(input) {
+        const val = input.value;
+        const row = input.closest('.dynamic-row');
+        if (!row || !clientMap['PDV'][val]) return;
+
+        const data = clientMap['PDV'][val];
+
+        // Rellenar campos si existen
+        const dirInput = row.querySelector('.autofill-dir');
+        const cityInput = row.querySelector('.autofill-city');
+        const telInput = row.querySelector('.autofill-tel');
+
+        if (dirInput) dirInput.value = data.direccion || '';
+        if (telInput) telInput.value = data.telefono || '';
+        if (cityInput) cityInput.value = data.ciudad || '';
+
+        // Efecto visual de confirmación
+        input.classList.add('is-valid');
+        setTimeout(() => input.classList.remove('is-valid'), 1000);
+    }
+
+    // --- ENVÍO DE DATOS (CREAR O EDITAR) ---
+    function submitData() {
+        const loader = document.getElementById('loader');
+        loader.style.display = 'flex';
+
+        const rows = document.querySelectorAll('.dynamic-row');
+        // Si es edición, solo tomamos la primera fila (ya que editamos 1 a 1)
+        if (isEditMode && rows.length > 1) {
+            loader.style.display = 'none';
+            return alert("En modo edición solo se puede guardar un registro a la vez.");
+        }
+
+        const dataArray = Array.from(rows).map(row => {
+            const inputs = row.querySelectorAll('input, select');
+            let obj = {};
+            inputs.forEach(input => obj[input.name] = input.value);
+            return obj;
+        });
+
+        if (dataArray.length === 0) {
+            loader.style.display = 'none';
+            return alert("No hay datos para guardar.");
+        }
+
+        if (isEditMode) {
+            // MODO EDICIÓN
+            google.script.run
+                .withSuccessHandler(res => {
+                    loader.style.display = 'none';
+                    if (res.success) {
+                        alert("✅ Registro actualizado correctamente.");
+                        cancelEditMode();
+                        refreshSummary();
+                    } else {
+                        alert("❌ Error: " + res.message);
+                    }
+                })
+                .withFailureHandler(err => {
+                    loader.style.display = 'none';
+                    alert('❌ Error: ' + err.message);
+                })
+                .updateRecord(currentType, currentEditRowIndex, dataArray[0]);
+        } else {
+            // MODO CREACIÓN (Original)
+            google.script.run
+                .withSuccessHandler(res => {
+                    loader.style.display = 'none';
+                    alert(`✅ Éxito: Se guardaron ${res.count} registros en ${currentType}.`);
+                    showTab(currentType); // Reset
+                })
+                .withFailureHandler(err => {
+                    loader.style.display = 'none';
+                    alert('❌ Error: ' + err.message);
+                })
+                .processMultipleRegistros(currentType, dataArray);
+        }
+    }
+
+    // --- RESUMEN DE DATOS ---
+    function refreshSummary() {
+        const tableBody = document.querySelector('#summary-table tbody');
+        tableBody.innerHTML = '<tr><td colspan="5" class="text-center">Cargando...</td></tr>';
+
+        google.script.run.withSuccessHandler(data => {
+            if (!data || data.length === 0) {
+                tableBody.innerHTML = '<tr><td colspan="5" class="text-center text-muted">Sin registros recientes</td></tr>';
+                return;
+            }
+
+            let html = '';
+            data.reverse().forEach(row => {
+                // Ajuste de columnas según lo que devuelve el servidor
+                html += `<tr>
+            <td><small>${row[0]}</small></td> <td><strong>${row[1]}</strong></td> <td><small>${row[2] || ''}</small></td> <td><small>${row[3] || ''}</small></td> <td>${row[row.length - 1] instanceof Date ? new Date(row[row.length - 1]).toLocaleDateString() : (row[row.length - 1] || '')}</td>
+         </tr>`;
+            });
+            tableBody.innerHTML = html;
+        }).getLastFiveEntries(currentType);
+    }
+
+    /**
+     * Gestiona el cambio automático de "Productos Nuevos" basado en el "Tipo de Cliente"
+     * en la interfaz del formulario.
+     */
+    function handleClientTypeChange(selectElement) {
+        // Localizamos la fila donde se hizo el cambio
+        const row = selectElement.closest('.dynamic-row');
+        // Buscamos el desplegable de productos dentro de esa misma fila
+        const productsSelect = row.querySelector('select[name="productos"]');
+
+        if (selectElement.value === "Nuevo") {
+            productsSelect.value = "Si";
+        } else {
+            productsSelect.value = "No";
+        }
+    }
+
+</script>
+<script>
+    // --- LÓGICA DASHBOARD Y BÚSQUEDA ---
+
+    function loadDashboard() {
+        google.script.run.withSuccessHandler(data => {
+            document.getElementById('dash-total').innerText = '$' + (data.totalVentas || 0).toLocaleString();
+            document.getElementById('dash-avg').innerText = '$' + (Math.round(data.ticketPromedio) || 0).toLocaleString();
+            document.getElementById('dash-new').innerText = (data.nuevosClientes || 0);
+            document.getElementById('dash-count').innerText = (data.countVentas || 0) + ' Transacciones';
+        }).getDashboardData();
+    }
+
+    function searchRecord() {
+        const id = document.getElementById('search-id').value;
+        if (!id) return alert("Ingrese un ID para buscar.");
+
+        const loader = document.getElementById('loader');
+        loader.style.display = 'flex';
+
+        google.script.run.withSuccessHandler(res => {
+            loader.style.display = 'none';
+            if (res.found) {
+                activateEditMode(id, res.rowIndex, res.data);
+            } else {
+                alert("❌ No se encontró ningún registro con ese ID en " + currentType);
+            }
+        }).searchRecord(currentType, id);
+    }
+
+    function activateEditMode(id, rowIndex, data) {
+        isEditMode = true;
+        currentEditId = id;
+        currentEditRowIndex = rowIndex;
+
+        // UI Updates
+        document.getElementById('edit-mode-alert').style.display = 'block';
+        document.getElementById('current-edit-id').innerText = id;
+        document.getElementById('rows-container').innerHTML = ''; // Limpiar
+
+        // Crear fila única y rellenar datos
+        const container = document.getElementById('rows-container');
+        const div = document.createElement('div');
+        div.className = 'dynamic-row row g-2 align-items-end border-bottom pb-2 mb-2';
+        // Generar template SIN botón borrar (para evitar borrar la fila en edición)
+        div.innerHTML = getFieldsTemplate(currentType);
+        container.appendChild(div);
+
+        // Rellenar campos
+        // La data viene como array posicional desde el servidor. 
+        // Necesitamos mapearla a los names del input según la estructura de Codigo.gs
+        // O mejor: usar un helper que rellene por índice si sabemos el orden, 
+        // pero getFormTemplate usa names.
+
+        // Estrategia: Llenar manualmente según tipo
+        const inputs = div.querySelectorAll('input, select');
+
+        // Helper para setear valor por name
+        const setVal = (name, val) => {
+            const el = div.querySelector(`[name="${name}"]`);
+            if (el) {
+                if (el.type === 'date' && val instanceof Date) el.value = val.toISOString().split('T')[0];
+                else el.value = val;
+            }
+        };
+
+        // Data Indices (Basado en Codigo.gs updateRecord/processMultipleRegistros)
+        // [0] es ID.
+        if (currentType === 'DOMICILIOS') {
+            // [0]ID, [1]ID_Pdv, [2]Dir, [3]Barrio, [4]Ciu, [5]Tel, [6]Fact, [7]Valor, [8]Medio, [9]Fecha
+            setVal('idClientePdv', data[1]);
+            setVal('direccion', data[2]);
+            setVal('barrio', data[3]);
+            setVal('ciudad', data[4]);
+            setVal('telefono', data[5]);
+            setVal('factura', data[6]);
+            setVal('valor', data[7]);
+        } else if (currentType === 'VENTAS') {
+            // [0]ID, [1]Vend, [2]CliBod, [3]Fact, [4]Pago, [5]Valor, [6]TipoCli, [7]ProdNuev, [8]Fecha
+            setVal('vendedor', data[1]);
+            setVal('idClienteBodega', data[2]);
+            setVal('factura', data[3]);
+            setVal('tipoPago', data[4]);
+            setVal('valor', data[5]);
+            setVal('tipoCliente', data[6]);
+            setVal('productos', data[7]);
+        } else if (currentType === 'BODEGA') {
+            // [0]ID, [1]Cliente, [2]Razón, [3]ID_Num, [4]Tipo, [5]Dir, [6]Tel, [7]Ciudad
+            setVal('cliente', data[1]);
+            setVal('razonSocial', data[2]);
+            setVal('identificacion', data[3]);
+            // tipoId no está en template actual? Revisar template. 
+            // setVal('tipoId', data[4]); 
+            setVal('direccion', data[5]);
+            setVal('telefono', data[6]);
+            setVal('ciudad', data[7]);
+        } else if (currentType === 'PDV') {
+            // [0]ID, [1]NOMBRE, [2]CIUDAD, [3]DIRECCION, [4]TELEFONO
+            setVal('nombre', data[1]);
+            setVal('ciudad', data[2]);
+            setVal('direccion', data[3]);
+            setVal('telefono', data[4]);
+        }
+    }
+
+    function cancelEditMode() {
+        isEditMode = false;
+        currentEditId = null;
+        currentEditRowIndex = null;
+        document.getElementById('edit-mode-alert').style.display = 'none';
+        document.getElementById('search-id').value = '';
+
+        // Reset form
+        showTab(currentType);
+    }
+
+</script>
