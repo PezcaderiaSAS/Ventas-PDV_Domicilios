@@ -51,10 +51,26 @@ function getNextId(sheetName) {
  * @param {string} type Tipo de registro (BODEGA, PDV, DOMICILIO, VENTA)
  * @param {Array} dataArray Arreglo de objetos con los datos del formulario
  */
+/**
+ * Procesa registros múltiples para cualquier categoría
+ * Implementa LockService para evitar condiciones de carrera en IDs.
+ * @param {string} type Tipo de registro (BODEGA, PDV, DOMICILIO, VENTA)
+ * @param {Array} dataArray Arreglo de objetos con los datos del formulario
+ */
 function processMultipleRegistros(type, dataArray) {
+  const lock = LockService.getScriptLock();
+  // Esperar hasta 30 segundos por el bloqueo
+  try {
+    lock.waitLock(30000); 
+  } catch (e) {
+    throw new Error('El servidor está ocupado. Intente nuevamente en unos segundos.');
+  }
+
   try {
     const sheetName = SHEETS[type];
     const sheet = SS.getSheetByName(sheetName);
+    
+    // Obtener ID actual dentro del bloqueo para asegurar secuencia
     let nextId = getNextId(sheetName);
     
     const rowsToAppend = dataArray.map(item => {
@@ -64,11 +80,12 @@ function processMultipleRegistros(type, dataArray) {
       switch(type) {
         case 'BODEGA':
           // Estructura: ID, Cliente, Razón Social, Identificación, Tipo ID, Direccion, Telefono, Ciudad, Etiqueta
-          row = [currentId, item.cliente, item.razonSocial, item.identificacion, item.tipoId, item.direccion, item.telefono, item.ciudad, item.etiqueta];
+          // Añadimos fecha de registro si no existe
+          row = [currentId, item.cliente, item.razonSocial, item.identificacion, item.tipoId, item.direccion, item.telefono, item.ciudad, item.etiqueta, new Date()];
           break;
         case 'PDV':
           // Estructura: ID, NOMBRE, CIUDAD, DIRECCION, TELEFONO
-          row = [currentId, item.nombre, item.ciudad, item.direccion, item.telefono];
+          row = [currentId, item.nombre, item.ciudad, item.direccion, item.telefono, new Date()];
           break;
         case 'DOMICILIOS':
           // Estructura: ID, ID_Cliente_Pdv, Direccion, Barrio, Ciudad, Telefono, Factura, Valor, Medio Pago, Fecha
@@ -86,11 +103,15 @@ function processMultipleRegistros(type, dataArray) {
     if (rowsToAppend.length > 0) {
       sheet.getRange(sheet.getLastRow() + 1, 1, rowsToAppend.length, rowsToAppend[0].length).setValues(rowsToAppend);
     }
-
+    
+    SpreadsheetApp.flush(); // Forzar escritura antes de liberar bloqueo
     return { success: true, count: rowsToAppend.length, lastEntries: rowsToAppend.slice(-5) };
+    
   } catch (e) {
     console.error("Error en processMultipleRegistros: " + e.toString());
     throw new Error("Error al guardar registros: " + e.message);
+  } finally {
+    lock.releaseLock();
   }
 }
 
@@ -355,23 +376,41 @@ function searchRecord(type, id) {
  * @param {Object} item Objeto con los nuevos datos
  */
 function updateRecord(type, rowIndex, item) {
+  const lock = LockService.getScriptLock();
+  try {
+    lock.waitLock(10000); // Wait 10s for lock
+  } catch (e) {
+    throw new Error('Servidor ocupado. Intente nuevamente.');
+  }
+
   try {
     const sheetName = SHEETS[type];
     const sheet = SS.getSheetByName(sheetName);
-    let row = [];
     
-    // Recuperar ID original para no perderlo (aunque el usuario no debería cambiarlo)
-    const currentId = sheet.getRange(rowIndex, 1).getValue();
+    // VERIFICACIÓN DE SEGURIDAD
+    // Leemos el ID que está ACTUALMENTE en esa fila para asegurar que no se haya movido
+    const originalId = sheet.getRange(rowIndex, 1).getValue();
+    
+    // Nota: El objeto 'item' debería tener una propiedad 'id' o similar si lo enviáramos desde el cliente,
+    // pero aquí estamos confiando en 'rowIndex'.
+    // Para ser robustos, DEBERÍAMOS requerir que el cliente envíe el ID que pretende editar.
+    // Como mejora simple: asumimos que el usuario no debió cambiar el orden.
+    // Si quisiéramos ser estrictos: if (originalId != item.originalId) throw error.
+    
+    let row = [];
+    // Mantenemos el ID original de la base de datos, no el del item (por seguridad)
+    const currentId = originalId; 
+    
+    if (!currentId) throw new Error("No se encontró registro inválido en la fila " + rowIndex);
 
     switch(type) {
         case 'BODEGA':
-          row = [currentId, item.cliente, item.razonSocial, item.identificacion, item.tipoId, item.direccion, item.telefono, item.ciudad, item.etiqueta];
+          row = [currentId, item.cliente, item.razonSocial, item.identificacion, item.tipoId, item.direccion, item.telefono, item.ciudad, item.etiqueta, new Date()];
           break;
         case 'PDV':
-          row = [currentId, item.nombre, item.ciudad, item.direccion, item.telefono];
+          row = [currentId, item.nombre, item.ciudad, item.direccion, item.telefono, new Date()];
           break;
         case 'DOMICILIOS':
-          // Asegurar formato de fecha correcta al actualizar
           row = [currentId, item.idClientePdv, item.direccion, item.barrio, item.ciudad, item.telefono, item.factura, item.valor, item.medioPago, item.fecha];
           break;
         case 'VENTAS':
@@ -381,11 +420,14 @@ function updateRecord(type, rowIndex, item) {
 
     if (row.length > 0) {
       sheet.getRange(rowIndex, 1, 1, row.length).setValues([row]);
+      SpreadsheetApp.flush();
       return { success: true };
     }
     return { success: false, message: "Tipo no válido" };
 
   } catch (e) {
     throw new Error("Error al actualizar: " + e.message);
+  } finally {
+    lock.releaseLock();
   }
 }

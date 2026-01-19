@@ -1,0 +1,189 @@
+<style>
+    /* --- VARIABLES & THEME --- */
+    :root {
+        --primary-color: #4361ee;
+        --secondary-color: #3f37c9;
+        --success-color: #4cc9f0;
+        --accent-color: #f72585;
+        --bg-color: #f8f9fa;
+        --card-bg: #ffffff;
+        --text-main: #2b2d42;
+        --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.05);
+        --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.12);
+        --radius: 16px;
+    }
+
+    body {
+        background-color: var(--bg-color);
+        font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+        color: var(--text-main);
+    }
+
+    /* --- CARDS & CONTAINERS --- */
+    .card {
+        border: none;
+        border-radius: var(--radius);
+        background: var(--card-bg);
+        box-shadow: var(--shadow-sm);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        overflow: hidden;
+    }
+
+    .card:hover {
+        transform: translateY(-5px);
+        box-shadow: var(--shadow-md);
+    }
+
+    /* --- DASHBOARD METRICS --- */
+    .metric-card {
+        position: relative;
+        padding: 2rem;
+        border-radius: var(--radius);
+        color: white;
+        background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+        overflow: hidden;
+    }
+
+    .metric-card.success {
+        background: linear-gradient(135deg, #10b981, #059669);
+    }
+
+    .metric-card.info {
+        background: linear-gradient(135deg, #3b82f6, #2563eb);
+    }
+
+    .metric-card.warning {
+        background: linear-gradient(135deg, #f59e0b, #d97706);
+    }
+
+    .metric-card h3 {
+        font-size: 2.5rem;
+        font-weight: 700;
+        margin: 10px 0;
+    }
+
+    .metric-card h5 {
+        opacity: 0.9;
+        font-size: 1rem;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+
+    .metric-card i {
+        position: absolute;
+        right: -20px;
+        bottom: -20px;
+        font-size: 8rem;
+        opacity: 0.1;
+        transform: rotate(-15deg);
+    }
+
+    /* --- NAVIGATION --- */
+    .nav-pills {
+        background: white;
+        padding: 10px;
+        border-radius: 50px;
+        box-shadow: var(--shadow-sm);
+        border: 1px solid rgba(0, 00, 0, 0.05);
+    }
+
+    .nav-pills .nav-link {
+        border-radius: 30px;
+        color: var(--text-main);
+        font-weight: 600;
+        transition: all 0.3s;
+        padding: 10px 20px;
+    }
+
+    .nav-pills .nav-link.active {
+        background-color: var(--primary-color);
+        color: white;
+        box-shadow: 0 4px 15px rgba(67, 97, 238, 0.4);
+        transform: scale(1.05);
+    }
+
+    /* --- BUTTONS --- */
+    .btn-primary {
+        background-color: var(--primary-color);
+        border: none;
+        border-radius: 30px;
+        padding: 10px 30px;
+        font-weight: 600;
+        box-shadow: 0 4px 15px rgba(67, 97, 238, 0.3);
+        transition: all 0.2s;
+    }
+
+    .btn-primary:hover {
+        background-color: var(--secondary-color);
+        transform: translateY(-2px);
+        box-shadow: 0 8px 20px rgba(67, 97, 238, 0.4);
+    }
+
+    .btn-outline-secondary {
+        border-radius: 30px;
+        border: 2px solid #e9ecef;
+        color: #6c757d;
+        font-weight: 600;
+    }
+
+    .btn-outline-secondary:hover {
+        background-color: #e9ecef;
+        color: #495057;
+    }
+
+    /* --- INPUTS --- */
+    .form-control,
+    .form-select {
+        border-radius: 12px;
+        border: 2px solid #f1f3f5;
+        padding: 10px 15px;
+        font-size: 0.95rem;
+        transition: all 0.3s;
+    }
+
+    .form-control:focus,
+    .form-select:focus {
+        border-color: var(--primary-color);
+        box-shadow: 0 0 0 4px rgba(67, 97, 238, 0.1);
+    }
+
+    .form-label {
+        font-weight: 600;
+        color: #6c757d;
+        margin-bottom: 5px;
+        font-size: 0.8rem;
+        text-transform: uppercase;
+    }
+
+    /* --- ANIMATIONS --- */
+    @keyframes slideIn {
+        from {
+            opacity: 0;
+            transform: translateY(20px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    #rows-container .dynamic-row {
+        animation: slideIn 0.3s ease forwards;
+    }
+
+    /* --- LOADING SPINNER --- */
+    .loading-overlay {
+        backdrop-filter: blur(5px);
+        background: rgba(255, 255, 255, 0.7);
+    }
+
+    .spinner-border {
+        width: 3rem;
+        height: 3rem;
+        border-width: 0.25em;
+        color: var(--primary-color);
+    }
+</style>
+<!-- SweetAlert2 CSS -->
+<link href="https://cdn.jsdelivr.net/npm/@sweetalert2/theme-bootstrap-4/bootstrap-4.min.css" rel="stylesheet">
